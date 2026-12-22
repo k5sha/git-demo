@@ -1,1 +1,3 @@
 app_env=dev
+log_level=INFO
+log_format=JSON
